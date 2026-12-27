@@ -1,30 +1,37 @@
-# HANDOFF — 北捷快查 v2
+# 北捷快查｜v2 交接
 
-2026-12-27｜b3211491
+2026-12-27　／　b3211491　／　互動前端與體驗設計
 
-## 交付索引
-- [評分總覽](https://www.figma.com/design/br3SaxHSKBPTd6bKTUd3Gr?node-id=45-3)
-- [介面設計](https://www.figma.com/design/br3SaxHSKBPTd6bKTUd3Gr?node-id=1-6)
-- [Agent 報告](https://www.figma.com/design/br3SaxHSKBPTd6bKTUd3Gr?node-id=79-89)
-- [Pitch 講稿](https://www.figma.com/design/br3SaxHSKBPTd6bKTUd3Gr?node-id=80-21)
-- [v1 封存](https://www.figma.com/design/br3SaxHSKBPTd6bKTUd3Gr?node-id=20-109)
-- [v2 封存](https://www.figma.com/design/br3SaxHSKBPTd6bKTUd3Gr?node-id=75-1396)
+[設計檔](https://www.figma.com/design/br3SaxHSKBPTd6bKTUd3Gr?node-id=14-3) · [介面頁](https://www.figma.com/design/br3SaxHSKBPTd6bKTUd3Gr?node-id=1-6)
 
-## 設計與實作規格
-- 390／768／1440 三種版面，共 39 張核心與狀態畫面；另有兩張 320px 重排檢核。
-- 共用 Figma 變數、文字樣式、按鈕、標籤、結果卡與 Auto Layout。
-- 中山到淡水示例：全票 50 元、38 分鐘；反向 50 元、36 分鐘。旅程不含額外候車時間。
-- 時間切換、去回程交換、文字選站與錯字恢復；保留路線代碼及站名，不只依賴色彩。
-- 主要操作目標至少 44px；一般文字對比門檻 4.5:1。
+## 設計決策
 
-## 版本與驗收
-v1 保留 19 張封存；v2 保留 45 張封存。依 Figma 審核紀錄，12 條指定路徑皆可達；不等同真人成功率。完整數據見 Agent 報告。
+保留學生提出的地圖疊加。手機用底列，桌機以左欄切換，三寬度都能用站名選站。v1 整片底板通往結果，v2 將票價及時間各自連到對應狀態。按交換後連同出發站、班表、分鐘數一起更新。
 
-## 限制
-固定站名與查詢情境，未串接即時資料；鍵盤與輔助科技實測、真人計時及 Pitch 錄影尚未完成。不得宣稱全面符合 WCAG。
+## 主要資料
 
-## 資料來源
-- https://web.metro.taipei/pages2026/WebStation/053/8
-- https://web.metro.taipei/pages2026/WebStation/071/8
-- https://web.metro.taipei/pages2026/WebStation/053/7
-- https://web.metro.taipei/pages2026/WebStation/071/7
+| 起點 | 終點 | 全票 | 分鐘 |
+|---|---|---|---|
+| 中山 | 淡水 | 50 | 38 |
+| 中山 | 北投 | 30 | 20 |
+| 中山 | 士林 | 20 | 10 |
+| 淡水 | 中山 | 50 | 36 |
+
+資料查核於 2026-12-27。[中山出發](https://web.metro.taipei/pages2026/WebStation/053/8) · [淡水出發](https://web.metro.taipei/pages2026/WebStation/071/8) · [中山早班](https://web.metro.taipei/img/ALL/timetables/053a.PDF) · [淡水早班](https://web.metro.taipei/img/ALL/timetables/071b.PDF)
+
+## 重現檢查
+
+由 M、T、D 各自的起點開始。以下編號跨寬度一致。
+
+1. 01 → 08 → 02 → 09 → 05　切換時間，點淡水，交換，開回程班表。
+2. 03 → 04 → 05　由路網點淡水，檢視設施與時刻表。
+3. 07 → 10 → 06 → 02 → 11　站名欄、試查淡永、更正、查出發時刻。
+4. 01 → 12 → 10 → 13　士林、換目的站、北投。
+
+三寬度 12 條路徑均存在，詳見 [Agent 測試報告](Agent-Review-v2.pdf)。這是靜態連線驗收。320 另附兩張重排範例。
+
+## 限制與後續
+
+原型使用預設站點、時段與錯字。沒有串接輸入法、即時班次、全網計價或售票。路網底圖為初版示意圖。上線前須重新取得官方資料，驗證鍵盤順序、螢幕閱讀器與瀏覽器重排。
+
+真人計畫為五人查詢票價、回程與錯字修正。以首頁出現起算，記錄完成時間、答案、點擊數、提示與原話。目標至少四人在十五秒內答對去程金額與時間。尚未取得實測資料。
