@@ -1,10 +1,12 @@
 # 北捷快查｜台北捷運票價與時間重新設計
 
-互動前端與體驗設計 115-1　｜　b3211491　｜　v2　｜　2026-12-27
+互動前端與體驗設計 115-1　｜　v2　｜　2026-12-27
 
 從中山出發，站在同一張路網圖上比較淡水、北投、士林的全票和旅程時間。以 Figma 原型呈現，無須建置網站。
 
 - [評分總覽](https://www.figma.com/design/br3SaxHSKBPTd6bKTUd3Gr?node-id=45-3)
+- [平板 Present](https://www.figma.com/proto/br3SaxHSKBPTd6bKTUd3Gr/RWD?page-id=1-6&node-id=13-208&starting-point-node-id=13%3A208&scaling=scale-down)
+- [桌機 Present](https://www.figma.com/proto/br3SaxHSKBPTd6bKTUd3Gr/RWD?page-id=1-6&node-id=13-497&starting-point-node-id=13%3A497&scaling=scale-down)
 - [手機 Present](https://www.figma.com/proto/br3SaxHSKBPTd6bKTUd3Gr/RWD?page-id=1-6&node-id=12-2&starting-point-node-id=12%3A2&scaling=scale-down)
 - [交接紀錄](HANDOFF.md)
 - [五分鐘 Pitch 講稿](PITCH.md)
